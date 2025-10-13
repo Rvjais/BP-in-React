@@ -4,7 +4,7 @@ import HeroSection from './components/HeroSection';
 import ServiceShowdown from './components/ServiceShowdown';
 import CaseStudyPreview from './components/CaseStudyPreview';
 import TestimonialCarousel from './components/TestimonialCrousel';
-import TrustSignals from './components/TrustSignal';
+// import TrustSignals from './components/TrustSignal';
 import StickyCtaBar from './components/StickyCtaBar';
 
 const Homepage = () => {
@@ -17,7 +17,7 @@ const Homepage = () => {
         <ServiceShowdown />
         <CaseStudyPreview />
         <TestimonialCarousel />
-        <TrustSignals />
+        {/* <TrustSignals /> */}
       </main>
 
       <StickyCtaBar />

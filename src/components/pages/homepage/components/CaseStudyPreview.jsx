@@ -3,7 +3,9 @@ import { useNavigate } from 'react-router-dom';
 import Button from '../../../ui/Button';
 import Icon from '../../../Appicon';
 import Image from '../../../AppImage';
-
+import AIIMS from '../../../../assets/aiims.webp'
+import Apollo from '../../../../assets/second.webp'
+import Ecovana from '../../../../assets/ecovana-logo.webp'
 const CaseStudyPreview = () => {
   const navigate = useNavigate();
   const [activeCase, setActiveCase] = useState(0);
@@ -12,17 +14,17 @@ const CaseStudyPreview = () => {
   const caseStudies = [
     {
       id: 1,
-      client: 'TechFlow Solutions',
-      industry: 'SaaS Technology',
+      client: 'AIIMS Geriatrics',
+      industry: 'Healthcare',
       challenge: 'Low organic visibility and poor conversion rates',
-      solution: 'Comprehensive SEO strategy with conversion optimization',
+      solution: 'Developed a comprehensive video marketing stratagy',
       results: {
         traffic: '+347%',
         conversions: '+156%',
         revenue: '$2.4M',
         timeframe: '6 months'
       },
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop',
+      image: AIIMS,
       testimonial: `"Branding Pioneers transformed our digital presence completely. The results exceeded our expectations and our revenue has tripled."`,
       clientName: 'Sarah Chen',
       clientRole: 'CEO, TechFlow Solutions',
@@ -30,7 +32,7 @@ const CaseStudyPreview = () => {
     },
     {
       id: 2,
-      client: 'EcoGreen Marketplace',
+      client: 'Apollo Indraprastha',
       industry: 'E-commerce',
       challenge: 'Limited social media presence and brand awareness',
       solution: 'Multi-channel social media strategy with influencer partnerships',
@@ -40,7 +42,7 @@ const CaseStudyPreview = () => {
         sales: '$1.8M',
         timeframe: '4 months'
       },
-      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop',
+      image: Apollo,
       testimonial: `"The social media strategy they developed helped us build a community of 50K+ engaged followers and significantly boosted our sales."`,
       clientName: 'Marcus Rodriguez',
       clientRole: 'Marketing Director, EcoGreen',
@@ -48,7 +50,7 @@ const CaseStudyPreview = () => {
     },
     {
       id: 3,
-      client: 'HealthFirst Clinic',
+      client: 'Ecovana',
       industry: 'Healthcare',
       challenge: 'Poor online reputation and low patient acquisition',
       solution: 'Reputation management with targeted digital advertising',
@@ -58,12 +60,14 @@ const CaseStudyPreview = () => {
         bookings: '$950K',
         timeframe: '5 months'
       },
-      image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=800&h=600&fit=crop',
+      image: Ecovana,
       testimonial: `"Our patient acquisition has never been better. The team's expertise in healthcare marketing is unmatched."`,
       clientName: 'Dr. Emily Watson',
       clientRole: 'Director, HealthFirst Clinic',
       tags: ['Reputation Management', 'Healthcare Marketing', 'PPC']
     }
+    
+    
   ];
 
   useEffect(() => {

@@ -13,7 +13,7 @@ const ContactMethods = () => {
       description: 'Speak directly with our strategy experts',
       details: 'Available Monday-Friday, 9 AM - 6 PM EST',
       action: 'Call Now',
-      value: '(555) 123-4567',
+      value: '+91 9811780937',
       color: 'bg-blue-500',
       benefits: [
         'Immediate response to your questions',

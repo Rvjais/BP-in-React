@@ -116,9 +116,9 @@ const ServiceShowcase = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 items-center ">
           {/* Service Navigation */}
-          <div className="space-y-4">
+          <div className="space-y-4 h-screen overflow-y-auto ">
             {services?.map((service, index) => (
               <div
                 key={service?.id}

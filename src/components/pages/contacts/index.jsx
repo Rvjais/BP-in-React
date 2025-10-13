@@ -7,7 +7,6 @@ import OfficeLocation from './components/OfficeLocation';
 import ResourcesSection from './components/ResourcesSection';
 import Icon from '../../Appicon';
 import Button from '../../ui/Button';
-
 const Contact = () => {
   const [showStickyBar, setShowStickyBar] = useState(false);
 
@@ -100,12 +99,12 @@ const Contact = () => {
                 <Button
                   variant="outline"
                   size="xl"
-                  onClick={() => window.open('tel:(555) 123-4567', '_self')}
+                  onClick={() => window.open('tel:+91 9811780937', '_self')}
                   iconName="Phone"
                   iconPosition="left"
                   className="border-white/30 text-white hover:bg-white/10"
                 >
-                  Call (555) 123-4567
+                  Call (91) 964816549
                 </Button>
               </div>
 
@@ -222,7 +221,7 @@ const Contact = () => {
               <div className="space-y-2">
                 <div className="flex items-center space-x-2">
                   <Icon name="Phone" size={14} color="currentColor" />
-                  <span className="text-sm text-slate-400">(555) 123-4567</span>
+                  <span className="text-sm text-slate-400">+91 9811780937</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <Icon name="Mail" size={14} color="currentColor" />

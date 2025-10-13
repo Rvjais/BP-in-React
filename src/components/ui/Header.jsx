@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import Icon from '../Appicon';
 import Button from './Button';
-
+import logo from '../../assets/logo.png'
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -56,8 +56,8 @@ const Header = () => {
           >
             <div className="flex items-center space-x-3">
               <div className="relative">
-                <div className="w-10 h-10 bg-gradient-brand rounded-lg flex items-center justify-center shadow-brand-sm">
-                  <Icon name="Zap" size={20} color="white" strokeWidth={2.5} />
+                <div className="w-10 h-10 bg-gradient-brand rounded flex items-center justify-center shadow-brand-sm">
+                  <img src={logo} alt="" />
                 </div>
                 <div className="absolute -top-1 -right-1 w-3 h-3 bg-accent rounded-full animate-pulse-subtle"></div>
               </div>

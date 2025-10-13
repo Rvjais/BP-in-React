@@ -238,7 +238,7 @@ const ConsultationBooking = () => {
                 <Input
                   label="Phone Number"
                   type="tel"
-                  placeholder="(555) 123-4567"
+                  placeholder="+91 9811780937"
                   value={formData?.phone}
                   onChange={(e) => handleInputChange('phone', e?.target?.value)}
                   error={errors?.phone}

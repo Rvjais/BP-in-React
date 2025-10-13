@@ -68,7 +68,7 @@ const ContactHero = ({ onBookConsultation }) => {
                 iconPosition="left"
                 className="border-white/30 text-white hover:bg-white/10"
               >
-                Call (555) 123-4567
+                Call +91 9811780937
               </Button>
             </div>
 

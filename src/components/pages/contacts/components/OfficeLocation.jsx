@@ -3,10 +3,10 @@ import Icon from '../../../Appicon';
 
 const OfficeLocation = () => {
   const officeDetails = {
-    address: "123 Innovation Drive, Suite 500",
-    city: "San Francisco, CA 94105",
-    phone: "(555) 123-4567",
-    email: "hello@brandingpioneers.com",
+    address: "Gurgaon, sector 32",
+    city: "Supremework | Coworking space",
+    phone: "+91 9811780937",
+    email: "official@brandingpioneers.com",
     hours: {
       weekdays: "Monday - Friday: 9:00 AM - 6:00 PM",
       weekend: "Saturday: 10:00 AM - 2:00 PM",
@@ -19,7 +19,7 @@ const OfficeLocation = () => {
   };
 
   const nearbyLandmarks = [
-    { name: "Financial District", distance: "0.3 miles", icon: "Building" },
+    { name: "", distance: "0.3 miles", icon: "Building" },
     { name: "Union Square", distance: "0.8 miles", icon: "MapPin" },
     { name: "BART Station", distance: "0.2 miles", icon: "Train" },
     { name: "Parking Garage", distance: "0.1 miles", icon: "Car" }
